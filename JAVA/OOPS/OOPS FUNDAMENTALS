@@ -1,0 +1,16 @@
+Why we need OOPS
+1. Code reusability: We can write a class once and create multiple objects from it instead of repeating the same code.
+2. Security: Encapsulation allows us to restrict direct access to data using access modifiers and controlled methods.
+3. Maintainability: Makes large applications easier to modify and manage.
+4. Modularity: Divides an application into smaller, manageable units.
+5. Extensibility: Makes it easier to add new features.
+
+ISSUES IN OOPS OR WHERE :
+Memory Fragmentation (The Cache Miss Problem):
+In OOP, objects are typically scattered across different parts of the computer's memory (heap allocation) and connected by pointers. When a CPU tries to read object data, it has to jump around memory.
+This causes cache misses, which drastically slow down performance.In vd games or in place where I have to render after 60 to 100 sec
+it cause this memory fragmentation
+OOP not good fir for data process:
+OOP wraps data inside classes and forces you to access it through methods (getters/setters).
+When you are processing millions of rows of data (like in a data pipeline or a machine learning model), wrapping every data point in an object creates massive memory bloat and makes batch transformations clunky.
+
