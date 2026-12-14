@@ -1,0 +1,18 @@
+Java memory management is a fundamental aspect of the Java Virtual Machine (JVM) that automates how memory is allocated and deallocated.
+Unlike languages like C or C++, where developers manually manage memory using malloc and free, Java handles memory allocation and cleanup automatically through Garbage Collection (GC).
+
+JAVA compile source code to bytecode and store that in hard drive or SSD
+WHEN YOU RUN JAVA APPLICATION JVM starts up and a subsystem called classLoader reads those .class files from disk.
+then JVM loads  bytecode structure, class metadata, constant pools, and method definitions into Metaspace (the non-heap native memory area).
+Once loaded into Metaspace, the JVM knows the blueprint of your classes.
+
+When your code uses that blueprint to create an actual object (e.g., MyClass obj = new MyClass();), the object instances and their instance variables are created and stored on the Heap, not in Metaspace.
+
++-----------------------------------------------------------------+
+|                       JVM Runtime Data Areas                    |
++---------------------------------+-------------------------------+
+|            Heap Area            |        Non-Heap Area          |
+|  (Young Gen + Old/Tenured Gen)  |  (Metaspace, JVM Code Cache)  |
++---------------------------------+-------------------------------+
+|      Thread-Private Areas: Stack, PC Registers, Native Method   |
++-----------------------------------------------------------------+

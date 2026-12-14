@@ -1,0 +1,68 @@
+Both class inheritance and interface implementation represent an IS-A relationship in Java.
+
+There are two ways to establish it:
+1. Class inheritance (extends)
+class Animal { }
+
+class Dog extends Animal { }
+
+
+Dog IS-A Animal.
+2. Interface implementation (implements)
+interface Flyable { }
+
+class Bird implements Flyable { }
+
+HAS-A relationship means one class contains a reference to an object of another class.
+
+It represents a relationship where one object uses or owns another object.
+
+There are two major types:
+
+1. Aggregation (Weak HAS-A)
+One class has another class, but both can exist independently.
+
+Example: Department HAS-A Teacher.
+class Teacher {
+    void teach() {
+        System.out.println("Teaching");
+    }
+}
+
+class Department {
+    Teacher teacher;
+
+    Department(Teacher teacher) {
+        this.teacher = teacher;
+    }
+}
+//here teacher and department both can exist independently.
+Teacher t= new Teacher();
+Department d= new Department(null);
+
+Composition (Strong HAS-A)
+One class owns another object, and the contained object's lifecycle is tied to the owner in the model.
+
+Example: House HAS-A Room.
+class Room {
+    void display() {
+        System.out.println("Room exists");
+    }
+}
+
+class House {
+    private Room room = new Room();
+}
+
+
+Here:
+- House creates and owns its Room.
+- The Room is treated as part of the House.
+- This is Composition.
+
+
+S-Single Responsibility Principle-One class should have one reason to change.
+O-Open/Closed-Open for Extends Closed for Modification
+L- Liskov Substitution Principle - Child classes should work Every child Class Should work perfectly whenever their parent work
+I-Interface Segregation Principle-Don't force classes to implement methods they don't need.
+D-Dependency Inversion Principle-High-level modules should not depend on low-level modules. Both should depend on abstractions.
