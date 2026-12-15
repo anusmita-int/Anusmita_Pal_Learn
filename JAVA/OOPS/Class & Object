@@ -1,0 +1,63 @@
+A class is a blueprint or template used to define the structure and behaviour of a user-defined data type.
+Object = Instance of a class (represents an actual entity).
+- Reference variable = Holds the reference to an object.
+
+public static void main(String[] args) {
+    methodA();
+}
+
+static void methodA() {
+    methodB();
+}
+
+static void methodB() {
+    System.out.println("Hello");
+}
+
+Stack execution
+1. main() frame created.
+2. methodA() frame created.
+3. methodB() frame created.
+4. methodB() frame removed.
+5. methodA() frame removed.
+6. main() frame removed.
+
+class Student{
+Student(String name,int num)
+{
+this.name=name;
+this.num=num;
+}
+}
+here this.name is instance variable
+and name is constructor parameter stored in constructor stack frame
+
+When an object is created, its constructor gets a stack frame when the constructor is invoked, while the object itself is allocated in Heap.
+
+
+/////////
+class Student {
+
+    String name = "Default";
+
+    Student(String name) {
+        name = name;
+    }
+
+    void display() {
+        System.out.println(name);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Student s1 = new Student("Rahul");
+        Student s2 = new Student("Anusmita");
+
+        s1.display();
+        s2.display();
+    }
+}
+ANSWER:
+correct ans is default default it does not update the constructor variable

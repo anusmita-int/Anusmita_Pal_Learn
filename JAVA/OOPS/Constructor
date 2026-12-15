@@ -1,0 +1,86 @@
+A constructor is used to initialize an object when it is created.
+Without a constructor  we need to manually add instance variable.
+
+Types of constructors
+A. Default constructor
+If you don't write  java provides a no argument default constructor
+B. No Argumemt Constructor:
+Constructor which has been written explicitly with giving parameter
+Parameterized constructor
+
+Accepts parameters to initialize an object.
+
+CONSTRUCTOR CHAINING: calling one constructor from another constructor:
+class Student{
+Student()
+{
+this();
+Student("Anusmita",23);
+System.out.println("No Argument constructor");
+}
+Student(String name,int age)
+{
+this.name=name;
+this.age=age;
+System.out.println(Parameterized Constructor");
+}
+}
+OUTPUT: NO ARGUMENT CONSTRUCTOR
+        PARAMETERIZED CONSTRUCTOR
+//// this() must be the first statement in a constructor.(IMP)
+Passing an object as a constructor parameter:
+
+class Address {
+    String city;
+
+    Address(String city) {
+        this.city = city;
+    }
+}
+
+class Student {
+    Address address;
+    int age;
+
+    Student(Address address, int age) {
+        this.address = address;
+        this.age = age;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Address a = new Address("Kolkata");
+        Student s = new Student(a, 22);
+    }
+}
+Execution way and memory management
+main() gets a stack frame
+Address Object is being created
+Student object is created.
+- A Student object is allocated in Heap.
+- Student constructor gets its own stack frame.
+- Constructor parameter address receives a copy of the reference value stored in a.
+
+
+
+Passing an object as a constructor parameter does not automatically mean tight coupling.
+
+It depends on whether the class depends on a specific concrete class or an abstraction.
+Tight Coupling example of object as a parameter in construcytor:
+class Address{
+Address(String city)
+{
+  this.city=city;
+}
+}
+class Student{
+Address address;
+
+    Student(Address address) {
+        this.address = address;
+    }
+}
+here both class can not exist independently
+
+Loosely Coupled example of Object as a parameter in constructor:

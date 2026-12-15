@@ -1,0 +1,41 @@
+Parent class reference hold child object
+class Notification{
+ public void notification()
+    {
+      System.out.println("Notification");
+    }
+}
+public class Emailnotification extends Notification{
+     public void   emailnotification()
+     {
+     System.out.println("Emailn notificatio ");
+     }
+}
+Public static void main(String[] args)
+{
+      Notification  notification = new Emailnotification();
+
+}
+
+notification.notification();      // Allowed
+notification.emailNotification(); // Compilation error
+workflow:
+JVM executes memory is allocated for complete child class
+2. Parent class initialization and constructor execute first.
+3. Child class initialization and constructor execute next.
+4. The complete child object is ready.
+So everything is in heap
+But still it was showing some  compilation error because during compile time
+Because Java checks the declared reference type at compile time.
+Your reference type is:
+Notification notification
+The Notification class does not declare emailNotification().
+Therefore, the compiler rejects the call.
+
+//Downcasting:
+You convert your parent class to a child reference
+Parent p = new Child();
+Child c=(child)p;
+now c.child_method();//  THIS IS RIGHT
+
+Parent p  =
