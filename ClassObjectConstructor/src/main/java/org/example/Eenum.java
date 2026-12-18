@@ -3,8 +3,8 @@ package org.example;
 enum Eenum {
     SUCESS,
     REVERT,
-    PENDING;
-    SUCESS(100);
+    PENDING,
+    SUCCESS(100);
     private int code;
     Eenum()
     {
@@ -13,5 +13,7 @@ enum Eenum {
     Eenum(int code)
     {
         this.code=code;
+        System.out.println("Parameterized Constructor");
+
     }
 }

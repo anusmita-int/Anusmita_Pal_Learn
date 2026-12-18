@@ -1,0 +1,7 @@
+Encapsulation means wrapping data (variables) and the methods that operate on that data into a single unit (class), while restricting direct access to the data.
+
+In simple words: Data hiding + controlled access.
+Private does not mean nobody can access it
+It means other classes cannot access it directly.
+Encapsulation  doesnot need private variable
+ACCESS CONTROL

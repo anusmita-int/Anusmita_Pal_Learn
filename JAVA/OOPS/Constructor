@@ -84,3 +84,17 @@ Address address;
 here both class can not exist independently
 
 Loosely Coupled example of Object as a parameter in constructor:
+
+
+
+
+
+
+
+
+
+
+
+
+
+2. Can a constructor be private? Yes. Used in Singleton patterns and utility classes.

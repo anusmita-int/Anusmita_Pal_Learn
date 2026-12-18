@@ -13,8 +13,12 @@ public class Main {
           localInnerClass.verifyCustomer();
           int cal = Utility.cal(4,5);
           System.out.println(cal);
+         Singelton oneobject =Singelton.getInstance();
+         System.out.println(oneobject.id);
+        Eenum sucess = Eenum.SUCESS;
+        /// ///After Enum Initialization
 
-        }
+    }
 
     }
 

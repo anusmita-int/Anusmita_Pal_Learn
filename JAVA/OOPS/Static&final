@@ -1,0 +1,19 @@
+A top level class cannot be static .A nested class can be declared as static.
+
+There are two types of nested classes:
+1. Static Nested Class
+2. Non-static Inner Class
+
+Static Nested Class
+A static nested class is a class declared inside another class using the static keyword.
+
+A static nested class can be accessed using the outer class name without creating an outer class object.
+
+
+
+
+
+Final method – Cannot be overridden
+Final class – Cannot be extended
+
+Java cannot directly access an instance variable from a static method because no particular object has been specified.

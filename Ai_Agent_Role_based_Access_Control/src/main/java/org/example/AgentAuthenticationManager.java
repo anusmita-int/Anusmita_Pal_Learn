@@ -7,5 +7,7 @@ public class AgentAuthenticationManager {
     {
         /// // authenticate
 
+
+        return true;
     }
 }

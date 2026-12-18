@@ -1,63 +1,33 @@
-A class is a blueprint or template used to define the structure and behaviour of a user-defined data type.
-Object = Instance of a class (represents an actual entity).
-- Reference variable = Holds the reference to an object.
+a class is a blueprint for creating objects, and it is a user-defined data type.
+An object is a real-world entity or an instance of a class.
 
-public static void main(String[] args) {
-    methodA();
+
+Types Of class:
+1. Concrete  Class::
+A normal class that can be instantiated (objects can be created).
+2.Abstract Class:
+class declared with abstract keyword .It can contain abstract and non-abstract methods. We cannot instantiate it directly.
+3.Final Class:
+A class declared with final cannot be extended or inheritate.
+4.POJO Class
+Plain Old Java Object. A simple Java class generally used to hold data.
+5.Singleton Class
+  A class designed to allow only one instance.
+6. Enum Class
+Used to define a fixed set of constants.
+enum Days {
+    MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY
 }
+7.Nested_Class
+A class declared inside another class.
 
-static void methodA() {
-    methodB();
-}
+There are four important types:
+- Static nested class
+- Non-static inner class
+- Local inner class
+- Anonymous inner class
 
-static void methodB() {
-    System.out.println("Hello");
-}
-
-Stack execution
-1. main() frame created.
-2. methodA() frame created.
-3. methodB() frame created.
-4. methodB() frame removed.
-5. methodA() frame removed.
-6. main() frame removed.
-
-class Student{
-Student(String name,int num)
-{
-this.name=name;
-this.num=num;
-}
-}
-here this.name is instance variable
-and name is constructor parameter stored in constructor stack frame
-
-When an object is created, its constructor gets a stack frame when the constructor is invoked, while the object itself is allocated in Heap.
-
-
-/////////
-class Student {
-
-    String name = "Default";
-
-    Student(String name) {
-        name = name;
-    }
-
-    void display() {
-        System.out.println(name);
-    }
-}
-
-public class Main {
-    public static void main(String[] args) {
-
-        Student s1 = new Student("Rahul");
-        Student s2 = new Student("Anusmita");
-
-        s1.display();
-        s2.display();
-    }
-}
-ANSWER:
-correct ans is default default it does not update the constructor variable
+8.Utility class-it  has no object only method are accessed by static class
+9.Singelton class-
+10.ENUM-A type Of Class used to define. An enum can have constructors, variables, methods, getters, setters (with limitations), and can implement interfaces.
+You cannot declare the same enum constant twice. Also, enum constants must all appear before the semicolon.

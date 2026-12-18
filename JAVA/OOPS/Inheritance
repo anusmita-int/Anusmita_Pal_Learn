@@ -38,4 +38,5 @@ Parent p = new Child();
 Child c=(child)p;
 now c.child_method();//  THIS IS RIGHT
 
-Parent p  =
+Parent p  = new Parent();
+Child c =(child)p;//This will give Classcast Exception

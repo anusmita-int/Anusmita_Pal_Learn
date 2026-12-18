@@ -7,7 +7,7 @@ public class Singelton {
     {
       this.id=id;
     }
-    public Singelton getInstance()
+    public static Singelton getInstance()
     {
         if(obj == null)
         {
@@ -16,7 +16,5 @@ public class Singelton {
 
         return obj;
     }
-    System.out.println(id)
-
 
 }

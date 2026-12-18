@@ -1,0 +1,12 @@
+The Prototype Design Pattern is a creational design pattern in Java.
+ It is used when we want to create a new object by copying an existing object instead of creating an entirely new object from scratch.
+
+ interface Student {
+     int age = 22;
+ }
+
+
+ Java automatically treats it as:
+ interface Student {
+     public static final int age = 22;
+ }

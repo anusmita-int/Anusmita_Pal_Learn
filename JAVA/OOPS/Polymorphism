@@ -1,0 +1,40 @@
+- Poly = Many
+- Morphism = Forms or shapes (not exactly "ways")
+Therefore:
+Polymorphism = Many Forms.
+
+- Compile-time polymorphism (overloading): compiler determines the method.
+- Runtime polymorphism (overriding): actual object determines the method at runtime.
+
+Method overriding happens when a child class provides its own implementation of a method already defined in the parent class.
+
+The @Override annotation in Java tells the compiler:
+
+"I intend to override a method from my parent class or implement an interface method."
+//WithOUT Overrride
+class Animal {
+    void sound() {
+        System.out.println("Animal sound");
+    }
+}
+
+class Dog extends Animal {
+
+    void sounds() {  // Typing mistake
+        System.out.println("Dog barks");
+    }
+}
+//WITH OVERRIDE
+class Animal {
+    void sound() {
+        System.out.println("Animal sound");
+    }
+}
+
+class Dog extends Animal {
+
+    @Override
+    void sounds() {
+        System.out.println("Dog barks");
+    }
+}
