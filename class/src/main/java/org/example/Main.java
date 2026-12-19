@@ -7,7 +7,6 @@ public class Main {
         LocalInnerClass localInnerClass = new LocalInnerClass();
         Eenum sucess = Eenum.SUCESS;
         /// ///After Enum Initialization
-
     }
 
     }
