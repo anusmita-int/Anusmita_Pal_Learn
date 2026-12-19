@@ -8,6 +8,9 @@ public class Main {
       encapsu.getAge();
       EncapOvveride encapOvveride = new EncapOvveride();
       System.out.println(encapOvveride.getter());
+      Compile_Time_Polymorphism compileTimePolymorphism = new Compile_Time_Polymorphism();
+    compileTimePolymorphism.Cal();
+    System.out.println(compileTimePolymorphism.cal(99,3));
         }
     }
 

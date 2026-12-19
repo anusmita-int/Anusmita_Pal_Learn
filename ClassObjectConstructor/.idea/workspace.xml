@@ -5,25 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="93cdda90-cbd8-422a-96b0-8cb2a4d3adfa" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/../Encapsulation/src/main/java/org/example/Compile_Time_Polymorphism.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Encapsulation/src/main/java/org/example/RunTimePolymorphism.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../JAVA/GarBage Collector" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../class/src/main/java/org/example/Main.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../.idea/Anusmita_Pal_Learn.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/Anusmita_Pal_Learn.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../class/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../class/.idea/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../class/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../class/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../class/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../class/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Constructorlearning.java" beforeDir="false" afterPath="$PROJECT_DIR$/../class/src/main/java/org/example/Constructorlearning.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Eenum.java" beforeDir="false" afterPath="$PROJECT_DIR$/../class/src/main/java/org/example/Eenum.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/LocalInnerClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/../class/src/main/java/org/example/LocalInnerClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Main.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/NestedClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/../class/src/main/java/org/example/NestedClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Singelton.java" beforeDir="false" afterPath="$PROJECT_DIR$/../class/src/main/java/org/example/Singelton.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Utility.java" beforeDir="false" afterPath="$PROJECT_DIR$/../class/src/main/java/org/example/Utility.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Encapsulation/src/main/java/org/example/Compile_Time_Polymorphism.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Encapsulation/src/main/java/org/example/Compile_Time_Polymorphism.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../Encapsulation/src/main/java/org/example/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Encapsulation/src/main/java/org/example/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Encapsulation/src/main/java/org/example/RunTimePolymorphism.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Encapsulation/src/main/java/org/example/RunTimePolymorphism.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../JAVA/GarBage Collector" beforeDir="false" afterPath="$PROJECT_DIR$/../JAVA/GarBage Collector" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../class/src/main/java/org/example/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../class/src/main/java/org/example/Main.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -64,7 +52,7 @@
   <component name="RunManager">
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="org.example.Main" />
-      <module name="ClassObjectConstructor" />
+      <module name="class" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="org.example.*" />

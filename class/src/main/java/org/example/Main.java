@@ -4,7 +4,7 @@ package org.example;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     static void main() {
-
+        LocalInnerClass localInnerClass = new LocalInnerClass();
         Eenum sucess = Eenum.SUCESS;
         /// ///After Enum Initialization
 

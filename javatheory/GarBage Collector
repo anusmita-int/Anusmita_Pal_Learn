@@ -1,0 +1,2 @@
+Garbage Collector is a component of the JVM that automatically manages memory by identifying
+and removing objects from the Heap memory that are no longer reachable or needed by the application.
