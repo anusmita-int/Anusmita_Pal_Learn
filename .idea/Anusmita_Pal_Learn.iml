@@ -3,8 +3,8 @@
   <component name="NewModuleRootManager" inherit-compiler-output="true">
     <exclude-output />
     <content url="file://$MODULE_DIR$">
-      <sourceFolder url="file://$MODULE_DIR$/Clonable/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Exception_Handling/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/clonable/src" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/Exception_Handling/target" />
     </content>
     <orderEntry type="inheritedJdk" />
