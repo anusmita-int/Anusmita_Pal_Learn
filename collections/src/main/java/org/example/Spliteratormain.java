@@ -25,4 +25,6 @@ public class Spliteratormain {
             return 0;
         }
     };
+
+
 }

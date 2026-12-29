@@ -25,14 +25,17 @@ public class Iteratormain {
 
         List<String> list = new ArrayList<>(Arrays.asList(arr));
         Iterator<String> it1 = list.iterator();
-        while (it1.hasNext())
+        /*while (it1.hasNext())
         {
               System.out.println(it1.next());
-        }
-        list.forEach(n->System.out.println(n));
+        }*/
+        String i=it1.next();
+        //list.forEach(n->System.out.println(n));
         Spliterator<String> spliterator = list.spliterator();
         System.out.println(spliterator.tryAdvance(n->System.out.println(n+"hh")));
-        System.out.println(spliterator.trySplit());
+       // System.out.println(spliterator.trySplit());
+        spliterator.forEachRemaining(n->System.out.println(n));
+
 
     }
 }

@@ -22,6 +22,8 @@ public static void main()
     linkedlist.add(2);
     linkedlist.add(3);
     linkedlist.add(4);
+    linkedlist.remove(0);
+    linkedlist.replaceAll(n->n%2);
     System.out.println(linkedlist);
     linkedlist.remove(0);
     System.out.println(linkedlist);
@@ -47,6 +49,8 @@ public static void main()
   stack.add(8);
   stack.add(7);
   stack.add(765);
+  List<Integer>l=new ArrayList<>(10);
+  //List<Integer>linkedlist= new LinkedList<>(10);LinkedList does not have an initial capacity parameter in Java.
   //stack.pop(); not  work because ovveride function  only and parent reference function
 }
 }
@@ -66,3 +70,12 @@ new ArrayList<>(List.of(1, 2, 3))
 4. The new ArrayList is mutable.
  */
 //Correct. of() is a static method in the List interface.
+//Method	Works with	Purpose
+//Collections.reverse(list)	List	Reverse existing elements
+//Collections.reverseOrder()	Returns Comparator	Reverse natural ordering
+//Collections.sort(list)	Sorts a list in natural order
+//Method	Argument	Purpose
+//Collections.reverse(list)	List	Reverse existing order
+//Collections.reverseOrder()	No argument	Returns reverse Comparator
+//Collections.sort(list)	List	Natural-order sorting
+//Collections.sort(list, comparator)	List + Comparator	Custom-order sorting
