@@ -65,3 +65,4 @@ new ArrayList<>(List.of(1, 2, 3))
 3. The constructor copies the elements into a new ArrayList.
 4. The new ArrayList is mutable.
  */
+//Correct. of() is a static method in the List interface.
